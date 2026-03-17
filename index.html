@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,6 +8,7 @@
   <link rel="stylesheet" href="style.css">
   <script src="app.js" defer></script>
 </head>
+
 <body>
   <header class="hero">
     <div class="hero__content">
@@ -35,6 +37,7 @@
         <div class="grupo-formulario">
           <label for="inputNumero">Tu número</label>
           <input type="number" id="inputNumero" min="1" max="100" placeholder="Escribe un número">
+          <p id="error"></p> <!-- Modificacón mensaje error-->
         </div>
 
         <div class="acciones">
@@ -54,7 +57,7 @@
       <p class="descripcion">
         Consigue acercarte a 7,5 sin pasarte. La máquina se planta al llegar a 6 o más.
       </p>
-    
+
       <div class="caja-juego">
         <div class="marcadores">
           <div class="marcador">
@@ -66,25 +69,25 @@
             <p class="puntuacion" id="puntuacionMaquina">0</p>
           </div>
         </div>
-    
+
         <div class="acciones">
           <button id="btnPedirCarta" class="btn btn-primario">Pedir carta</button>
           <button id="btnPlantarse" class="btn">Plantarse</button>
           <button id="btnNuevaPartidaSiete" class="btn">Nueva partida</button>
         </div>
-    
+
         <div class="resultado">
           <p><strong>Última carta jugador:</strong> <span id="ultimaCartaJugador">-</span></p>
           <p><strong>Última carta máquina:</strong> <span id="ultimaCartaMaquina">-</span></p>
           <p id="mensajeSiete" class="mensaje"></p>
         </div>
-    
+
         <div class="zona-cartas">
           <div class="bloque-cartas">
             <h3>Cartas del jugador</h3>
             <div id="cartasJugador" class="cartas-contenedor"></div>
           </div>
-    
+
           <div class="bloque-cartas">
             <h3>Cartas de la máquina</h3>
             <div id="cartasMaquina" class="cartas-contenedor"></div>
@@ -98,7 +101,7 @@
       <p class="descripcion">
         Juega contra la máquina y guarda el historial de partidas.
       </p>
-    
+
       <div class="caja-juego">
         <div class="acciones">
           <button id="btnPiedra" class="btn btn-primario">Piedra</button>
@@ -106,13 +109,13 @@
           <button id="btnTijera" class="btn btn-primario">Tijera</button>
           <button id="btnReiniciarPPT" class="btn">Borrar historial</button>
         </div>
-    
+
         <div class="resultado">
           <p><strong>Jugador:</strong> <span id="eleccionJugador">-</span></p>
           <p><strong>Máquina:</strong> <span id="eleccionMaquina">-</span></p>
           <p id="mensajePPT" class="mensaje"></p>
         </div>
-    
+
         <div class="estadisticas">
           <div class="stat">
             <span>Total</span>
@@ -131,7 +134,7 @@
             <strong id="empatadasPPT">0</strong>
           </div>
         </div>
-    
+
         <div class="historial">
           <h3>Historial de partidas</h3>
           <ul id="listaHistorialPPT" class="lista-historial">
@@ -142,4 +145,5 @@
     </section>
   </main>
 </body>
+
 </html>

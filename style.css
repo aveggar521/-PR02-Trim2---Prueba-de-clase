@@ -9,6 +9,11 @@ body {
   color: #1f2933;
 }
 
+#error {
+  color: red;
+  /* Modificacón mensaje error*/
+}
+
 .hero {
   background: linear-gradient(135deg, #1f3c88, #39a0ed);
   color: white;
